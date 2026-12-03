@@ -21,10 +21,11 @@
 		""
 	],
 	"LVS_SPICE_FILES": [
-		""
+		"$UPRJ_ROOT/src/analog/spice/ring_oscillator_final.spice"
 	],
 	"LVS_VERILOG_FILES": [
-		""
+		"$UPRJ_ROOT/src/top_level_netlist/A53_chip_top.pnl.v",
+		"$UPRJ_ROOT/src/digital_netlist/trng_top.pnl.v"
 	],
 	"LAYOUT_FILE": "$UPRJ_ROOT/gds/A53_chip_top.gds"
 }
