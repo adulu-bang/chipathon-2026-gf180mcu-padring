@@ -3,125 +3,139 @@ DIVIDERCHAR "/" ;
 BUSBITCHARS "[]" ;
 DESIGN A53_D ;
 UNITS DISTANCE MICRONS 200 ;
-DIEAREA ( 0 0 ) ( 110000 110000 ) ;
+DIEAREA ( 0 0 ) ( 121000 121000 ) ;
 PINS 36 ;
 - GND + NET GND + DIRECTION INOUT + USE GROUND
-  + LAYER Metal2 ( 0 21828 ) ( 200 23728 )
-  + LAYER Metal2 ( 0 19198 ) ( 200 21248 )
-  + LAYER Metal2 ( 0 16828 ) ( 200 18878 )
-  + LAYER Metal2 ( 0 14122 ) ( 200 16172 )
-  + LAYER Metal2 ( 0 11752 ) ( 200 13802 )
-  + LAYER Metal2 ( 0 9272 ) ( 200 11172 )
+  + LAYER Metal2 ( 0 12828 ) ( 200 14728 )
+  + LAYER Metal2 ( 0 10198 ) ( 200 12248 )
+  + LAYER Metal2 ( 0 7828 ) ( 200 9878 )
+  + LAYER Metal2 ( 0 5122 ) ( 200 7172 )
+  + LAYER Metal2 ( 0 2752 ) ( 200 4802 )
+  + LAYER Metal2 ( 0 272 ) ( 200 2172 )
   + FIXED ( 0 0 ) N ;
 - rst_n_PU + NET rst_n_PU + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 42731 ) ( 200 42807 )
+  + LAYER Metal2 ( 0 33731 ) ( 200 33807 )
   + FIXED ( 0 0 ) N ;
 - rst_n_PD + NET rst_n_PD + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 41858 ) ( 200 41934 )
+  + LAYER Metal2 ( 0 32858 ) ( 200 32934 )
   + FIXED ( 0 0 ) N ;
 - rst_n + NET rst_n + DIRECTION INPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 29752 ) ( 200 29828 )
+  + LAYER Metal2 ( 0 20752 ) ( 200 20828 )
   + FIXED ( 0 0 ) N ;
 - clk_PU + NET clk_PU + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 62731 ) ( 200 62807 )
+  + LAYER Metal2 ( 0 53731 ) ( 200 53807 )
   + FIXED ( 0 0 ) N ;
 - clk_PD + NET clk_PD + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 61858 ) ( 200 61934 )
+  + LAYER Metal2 ( 0 52858 ) ( 200 52934 )
   + FIXED ( 0 0 ) N ;
 - clk + NET clk + DIRECTION INPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 49752 ) ( 200 49828 )
+  + LAYER Metal2 ( 0 40752 ) ( 200 40828 )
   + FIXED ( 0 0 ) N ;
 - test_data_in_PU + NET test_data_in_PU + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 82731 ) ( 200 82807 )
+  + LAYER Metal2 ( 0 73731 ) ( 200 73807 )
   + FIXED ( 0 0 ) N ;
 - test_data_in_PD + NET test_data_in_PD + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 81858 ) ( 200 81934 )
+  + LAYER Metal2 ( 0 72858 ) ( 200 72934 )
   + FIXED ( 0 0 ) N ;
 - test_data_in + NET test_data_in + DIRECTION INPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 69752 ) ( 200 69828 )
+  + LAYER Metal2 ( 0 60752 ) ( 200 60828 )
   + FIXED ( 0 0 ) N ;
 - test_mode_en_PU + NET test_mode_en_PU + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 102731 ) ( 200 102807 )
+  + LAYER Metal2 ( 0 93731 ) ( 200 93807 )
   + FIXED ( 0 0 ) N ;
 - test_mode_en_PD + NET test_mode_en_PD + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 101858 ) ( 200 101934 )
+  + LAYER Metal2 ( 0 92858 ) ( 200 92934 )
   + FIXED ( 0 0 ) N ;
 - test_mode_en + NET test_mode_en + DIRECTION INPUT + USE SIGNAL
-  + LAYER Metal2 ( 0 89752 ) ( 200 89828 )
+  + LAYER Metal2 ( 0 80752 ) ( 200 80828 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_CS + NET data_serial_out_CS + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 20252 109800 ) ( 20328 110000 )
+  + LAYER Metal2 ( 0 114252 ) ( 200 114328 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_SL + NET data_serial_out_SL + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 7190 109800 ) ( 7266 110000 )
+  + LAYER Metal2 ( 0 101190 ) ( 200 101266 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_IE + NET data_serial_out_IE + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 18647 109800 ) ( 18723 110000 )
+  + LAYER Metal2 ( 0 112647 ) ( 200 112723 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_OE + NET data_serial_out_OE + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 6898 109800 ) ( 6974 110000 )
+  + LAYER Metal2 ( 0 100898 ) ( 200 100974 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_PU + NET data_serial_out_PU + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 19731 109800 ) ( 19807 110000 )
+  + LAYER Metal2 ( 0 113731 ) ( 200 113807 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_PD + NET data_serial_out_PD + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 18858 109800 ) ( 18934 110000 )
+  + LAYER Metal2 ( 0 112858 ) ( 200 112934 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_OUT + NET data_serial_out_OUT + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 7044 109800 ) ( 7120 110000 )
+  + LAYER Metal2 ( 0 101044 ) ( 200 101120 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_PDRV0 + NET data_serial_out_PDRV0 + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 19502 109800 ) ( 19578 110000 )
+  + LAYER Metal2 ( 0 113502 ) ( 200 113578 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_PDRV1 + NET data_serial_out_PDRV1 + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 19360 109800 ) ( 19436 110000 )
+  + LAYER Metal2 ( 0 113360 ) ( 200 113436 )
   + FIXED ( 0 0 ) N ;
 - data_serial_out_IN + NET data_serial_out_IN + DIRECTION INPUT + USE SIGNAL
-  + LAYER Metal2 ( 6752 109800 ) ( 6828 110000 )
+  + LAYER Metal2 ( 0 100752 ) ( 200 100828 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_CS + NET bist_flag_out_CS + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 40252 109800 ) ( 40328 110000 )
+  + LAYER Metal2 ( 20252 120800 ) ( 20328 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_SL + NET bist_flag_out_SL + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 27190 109800 ) ( 27266 110000 )
+  + LAYER Metal2 ( 7190 120800 ) ( 7266 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_IE + NET bist_flag_out_IE + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 38647 109800 ) ( 38723 110000 )
+  + LAYER Metal2 ( 18647 120800 ) ( 18723 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_OE + NET bist_flag_out_OE + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 26898 109800 ) ( 26974 110000 )
+  + LAYER Metal2 ( 6898 120800 ) ( 6974 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_PU + NET bist_flag_out_PU + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 39731 109800 ) ( 39807 110000 )
+  + LAYER Metal2 ( 19731 120800 ) ( 19807 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_PD + NET bist_flag_out_PD + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 38858 109800 ) ( 38934 110000 )
+  + LAYER Metal2 ( 18858 120800 ) ( 18934 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_OUT + NET bist_flag_out_OUT + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 27044 109800 ) ( 27120 110000 )
+  + LAYER Metal2 ( 7044 120800 ) ( 7120 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_PDRV0 + NET bist_flag_out_PDRV0 + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 39502 109800 ) ( 39578 110000 )
+  + LAYER Metal2 ( 19502 120800 ) ( 19578 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_PDRV1 + NET bist_flag_out_PDRV1 + DIRECTION OUTPUT + USE SIGNAL
-  + LAYER Metal2 ( 39360 109800 ) ( 39436 110000 )
+  + LAYER Metal2 ( 19360 120800 ) ( 19436 121000 )
   + FIXED ( 0 0 ) N ;
 - bist_flag_out_IN + NET bist_flag_out_IN + DIRECTION INPUT + USE SIGNAL
-  + LAYER Metal2 ( 26752 109800 ) ( 26828 110000 )
+  + LAYER Metal2 ( 6752 120800 ) ( 6828 121000 )
   + FIXED ( 0 0 ) N ;
 - vin_vco + NET vin_vco + DIRECTION INOUT + USE SIGNAL
-  + LAYER Metal2 ( 57424 109800 ) ( 57932 110000 )
+  + LAYER Metal2 ( 37424 120800 ) ( 37932 121000 )
+  + LAYER Metal2 ( 36288 120800 ) ( 36796 121000 )
+  + LAYER Metal2 ( 35152 120800 ) ( 35660 121000 )
+  + LAYER Metal2 ( 34016 120800 ) ( 34524 121000 )
+  + LAYER Metal2 ( 32476 120800 ) ( 32984 121000 )
+  + LAYER Metal2 ( 31340 120800 ) ( 31848 121000 )
+  + LAYER Metal2 ( 30204 120800 ) ( 30712 121000 )
+  + LAYER Metal2 ( 29068 120800 ) ( 29576 121000 )
   + FIXED ( 0 0 ) N ;
 - analog_raw_out + NET analog_raw_out + DIRECTION INOUT + USE SIGNAL
-  + LAYER Metal2 ( 77424 109800 ) ( 77932 110000 )
+  + LAYER Metal2 ( 57424 120800 ) ( 57932 121000 )
+  + LAYER Metal2 ( 56288 120800 ) ( 56796 121000 )
+  + LAYER Metal2 ( 55152 120800 ) ( 55660 121000 )
+  + LAYER Metal2 ( 54016 120800 ) ( 54524 121000 )
+  + LAYER Metal2 ( 52476 120800 ) ( 52984 121000 )
+  + LAYER Metal2 ( 51340 120800 ) ( 51848 121000 )
+  + LAYER Metal2 ( 50204 120800 ) ( 50712 121000 )
+  + LAYER Metal2 ( 49068 120800 ) ( 49576 121000 )
   + FIXED ( 0 0 ) N ;
 - VDD + NET VDD + DIRECTION INOUT + USE POWER
-  + LAYER Metal2 ( 98828 109800 ) ( 100728 110000 )
-  + LAYER Metal2 ( 96198 109800 ) ( 98248 110000 )
-  + LAYER Metal2 ( 93828 109800 ) ( 95878 110000 )
-  + LAYER Metal2 ( 91122 109800 ) ( 93172 110000 )
-  + LAYER Metal2 ( 88752 109800 ) ( 90802 110000 )
-  + LAYER Metal2 ( 86272 109800 ) ( 88172 110000 )
+  + LAYER Metal2 ( 78828 120800 ) ( 80728 121000 )
+  + LAYER Metal2 ( 76198 120800 ) ( 78248 121000 )
+  + LAYER Metal2 ( 73828 120800 ) ( 75878 121000 )
+  + LAYER Metal2 ( 71122 120800 ) ( 73172 121000 )
+  + LAYER Metal2 ( 68752 120800 ) ( 70802 121000 )
+  + LAYER Metal2 ( 66272 120800 ) ( 68172 121000 )
   + FIXED ( 0 0 ) N ;
 END PINS
 END DESIGN
