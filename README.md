@@ -13,12 +13,12 @@
 
 | Verification Stage | Scope | Tool / Flow | Status | Log |
 | :--- | :--- | :--- | :--- | :--- |
-| **Standalone Macro DRC** | `ring_oscillator_final.gds` | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed (0 errors)** | [`signoff_reports/ro_drc_full.lyrdb`](signoff_reports/ro_drc_full.lyrdb) |
-| **Top-Level Full DRC** | `A53_chip_top.gds` | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed (0 errors)** | [`signoff_reports/a53_drc_full.lyrdb`](signoff_reports/a53_drc_full.lyrdb) |
-| **Slot Connectivity DRC** | `A53_chip_top.gds` | KLayout (`conn_drc=true`) | **Passed (0 errors)** | [`signoff_reports/a53_drc_conn.lyrdb`](signoff_reports/a53_drc_conn.lyrdb) |
-| **Antenna DRC** | `A53_chip_top.gds` | KLayout (`antenna.drc`) | **Passed (0 errors)** | [`signoff_reports/a53_antenna.lyrdb`](signoff_reports/a53_antenna.lyrdb) |
-| **Analog Macro LVS** | `ring_oscillator_final` | Magic + Netgen (`142/142` devs, `98/98` nets) | **Passed (Unique Match)** | [`signoff_reports/ro_lvs_final.log`](signoff_reports/ro_lvs_final.log) |
-| **Top-Level Integration LVS** | `A53_chip_top` | Magic + Netgen (`54/54` insts, `48/48` nets) | **Passed (Unique Match)** | [`signoff_reports/a53_top_lvs.log`](signoff_reports/a53_top_lvs.log)|
+| **Standalone Macro DRC** | `ring_oscillator_final.gds` | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed** | [`signoff_reports/ro_drc_full.lyrdb`](signoff_reports/ro_drc_full.lyrdb) |
+| **Top-Level Full DRC** | `A53_chip_top.gds` | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed** | [`signoff_reports/a53_drc_full.lyrdb`](signoff_reports/a53_drc_full.lyrdb) |
+| **Slot Connectivity DRC** | `A53_chip_top.gds` | KLayout (`conn_drc=true`) | **Passed** | [`signoff_reports/a53_drc_conn.lyrdb`](signoff_reports/a53_drc_conn.lyrdb) |
+| **Antenna DRC** | `A53_chip_top.gds` | KLayout (`antenna.drc`) | **Passed** | [`signoff_reports/a53_antenna.lyrdb`](signoff_reports/a53_antenna.lyrdb) |
+| **Analog Macro LVS** | `ring_oscillator_final` | Magic + Netgen (`142/142` devs, `98/98` nets) | **Passed** | [`signoff_reports/ro_lvs_final.log`](signoff_reports/ro_lvs_final.log) |
+| **Top-Level Integration LVS** | `A53_chip_top` | Magic + Netgen (`54/54` insts, `48/48` nets) | **Passed** | [`signoff_reports/a53_top_lvs.log`](signoff_reports/a53_top_lvs.log)|
 | **Analog PEX / PVT / MC** | `ring_oscillator_final` | Magic PEX + NGSpice | **Next** | Post-layout nominal, corner & mismatch sweep |
 | **Mixed-Signal Co-Sim** | PEX Analog + Digital RTL | NGSpice `vlnggen` + Verilator | **Planned** | End-to-end bitstream-to-UART chain |
 
