@@ -77,10 +77,10 @@ Netlists match uniquely.
 Subcircuit pins:
 Circuit 1: ring_oscillator_final           |Circuit 2: ring_oscillator_final           
 -------------------------------------------|-------------------------------------------
-VinVCO                                     |VinVCO                                     
-VO                                         |vo                                         
 VDD                                        |VDD                                        
 GND                                        |GND                                        
+VinVCO                                     |VinVCO                                     
+VO                                         |VO                                         
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes ring_oscillator_final and ring_oscillator_final are equivalent.

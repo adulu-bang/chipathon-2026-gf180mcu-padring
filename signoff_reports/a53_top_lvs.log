@@ -1,0 +1,563 @@
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_05v0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor2_1 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (5)                              |pfet_05v0 (5)                              
+nfet_05v0 (5)                              |nfet_05v0 (5)                              
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__xor2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__xor2_1 
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+VSS                                        |VSS                                        
+A1                                         |A1                                         
+Z                                          |Z                                          
+VDD                                        |VDD                                        
+VPW                                        |VPW                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__xor2_1 and gf180mcu_fd_sc_mcu7t5v0__xor2_1 are equivalent.
+
+Cell gf180mcu_fd_sc_mcu7t5v0__antenna (0) disconnected node: VSS
+Cell gf180mcu_fd_sc_mcu7t5v0__antenna (0) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__antenna (1) disconnected node: VDD
+Cell gf180mcu_fd_sc_mcu7t5v0__antenna (1) disconnected node: VSS
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__antenn |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__antenn 
+-------------------------------------------|-------------------------------------------
+diode_nd2ps_06v0 (1)                       |diode_nd2ps_06v0 (1)                       
+diode_pd2nw_06v0 (1)                       |diode_pd2nw_06v0 (1)                       
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__antenn |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__antenn 
+-------------------------------------------|-------------------------------------------
+I                                          |I                                          
+VPW                                        |VPW                                        
+VNW                                        |VNW                                        
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__antenna and gf180mcu_fd_sc_mcu7t5v0__antenna are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (2)                              |pfet_05v0 (2)                              
+nfet_05v0 (2)                              |nfet_05v0 (2)                              
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 4 symmetries.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_8 and gf180mcu_fd_sc_mcu7t5v0__fillcap_8 are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (1)                              |nfet_05v0 (1)                              
+pfet_05v0 (1)                              |pfet_05v0 (1)                              
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_4 and gf180mcu_fd_sc_mcu7t5v0__fillcap_4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (4)                              |pfet_05v0 (4)                              
+nfet_05v0 (4)                              |nfet_05v0 (4)                              
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 4 symmetries.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_16 and gf180mcu_fd_sc_mcu7t5v0__fillcap_16 are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (8)                              |pfet_05v0 (8)                              
+nfet_05v0 (8)                              |nfet_05v0 (8)                              
+Number of devices: 16                      |Number of devices: 16                      
+Number of nets: 20                         |Number of nets: 20                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 4 symmetries.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_32 and gf180mcu_fd_sc_mcu7t5v0__fillcap_32 are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (16)                             |nfet_05v0 (16)                             
+pfet_05v0 (16)                             |pfet_05v0 (16)                             
+Number of devices: 32                      |Number of devices: 32                      
+Number of nets: 36                         |Number of nets: 36                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 4 symmetries.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__fillca |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__fillca 
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__fillcap_64 and gf180mcu_fd_sc_mcu7t5v0__fillcap_64 are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and2_1 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (3)                              |pfet_05v0 (3)                              
+nfet_05v0 (3)                              |nfet_05v0 (3)                              
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__and2_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__and2_1 
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+VSS                                        |VSS                                        
+A2                                         |A2                                         
+Z                                          |Z                                          
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__and2_1 and gf180mcu_fd_sc_mcu7t5v0__and2_1 are equivalent.
+
+Class gf180mcu_fd_sc_mcu7t5v0__mux2_2 (0):  Merged 2 parallel devices.
+Class gf180mcu_fd_sc_mcu7t5v0__mux2_2 (1):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__mux2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__mux2_2 
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (7->6)                           |pfet_05v0 (7->6)                           
+nfet_05v0 (7->6)                           |nfet_05v0 (7->6)                           
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__mux2_2 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__mux2_2 
+-------------------------------------------|-------------------------------------------
+VPW                                        |VPW                                        
+VNW                                        |VNW                                        
+VSS                                        |VSS                                        
+S                                          |S                                          
+VDD                                        |VDD                                        
+Z                                          |Z                                          
+I1                                         |I1                                         
+I0                                         |I0                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__mux2_2 and gf180mcu_fd_sc_mcu7t5v0__mux2_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dlyb_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dlyb_1 
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (6)                              |nfet_05v0 (6)                              
+pfet_05v0 (6)                              |pfet_05v0 (6)                              
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__dlyb_1 |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__dlyb_1 
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+VPW                                        |VPW                                        
+VNW                                        |VNW                                        
+I                                          |I                                          
+Z                                          |Z                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__dlyb_1 and gf180mcu_fd_sc_mcu7t5v0__dlyb_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tiel   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tiel   
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (1)                              |nfet_05v0 (1)                              
+pfet_05v0 (1)                              |pfet_05v0 (1)                              
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tiel   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tiel   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+ZN                                         |ZN                                         
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__tiel and gf180mcu_fd_sc_mcu7t5v0__tiel are equivalent.
+
+Subcircuit summary:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tieh   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tieh   
+-------------------------------------------|-------------------------------------------
+pfet_05v0 (1)                              |pfet_05v0 (1)                              
+nfet_05v0 (1)                              |nfet_05v0 (1)                              
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: gf180mcu_fd_sc_mcu7t5v0__tieh   |Circuit 2: gf180mcu_fd_sc_mcu7t5v0__tieh   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VPW                                        |VPW                                        
+VDD                                        |VDD                                        
+Z                                          |Z                                          
+VNW                                        |VNW                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes gf180mcu_fd_sc_mcu7t5v0__tieh and gf180mcu_fd_sc_mcu7t5v0__tieh are equivalent.
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__fillcap_4 in circuit trng_top (0)(117 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__oai21_1 in circuit trng_top (0)(12 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__nand2_1 in circuit trng_top (0)(27 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 in circuit trng_top (0)(64 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__clkinv_1 in circuit trng_top (0)(27 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__nor3_1 in circuit trng_top (0)(4 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__antenna in circuit trng_top (0)(18 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__dlyb_1 in circuit trng_top (0)(19 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__fillcap_8 in circuit trng_top (0)(78 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 in circuit trng_top (0)(9 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__aoi22_1 in circuit trng_top (0)(4 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__nor2_1 in circuit trng_top (0)(15 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__nand3_1 in circuit trng_top (0)(9 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__nand4_1 in circuit trng_top (0)(2 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__and3_1 in circuit trng_top (0)(3 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__and2_1 in circuit trng_top (0)(9 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__xor2_1 in circuit trng_top (0)(13 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__oai31_1 in circuit trng_top (0)(1 instance)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__aoi21_1 in circuit trng_top (0)(16 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__buf_4 in circuit trng_top (0)(1 instance)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__mux2_2 in circuit trng_top (0)(18 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__fillcap_16 in circuit trng_top (0)(43 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__or4_1 in circuit trng_top (0)(1 instance)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__and4_1 in circuit trng_top (0)(9 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 in circuit trng_top (0)(7 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__oai22_1 in circuit trng_top (0)(4 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__dlyc_1 in circuit trng_top (0)(1 instance)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__fillcap_64 in circuit trng_top (0)(1 instance)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__fillcap_32 in circuit trng_top (0)(9 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 in circuit trng_top (0)(4 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__xnor2_1 in circuit trng_top (0)(7 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__oai32_1 in circuit trng_top (0)(5 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__buf_2 in circuit trng_top (0)(2 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__oai211_1 in circuit trng_top (0)(3 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__oai221_1 in circuit trng_top (0)(1 instance)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__nor4_1 in circuit trng_top (0)(3 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__aoi211_1 in circuit trng_top (0)(2 instances)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__or3_1 in circuit trng_top (0)(1 instance)
+Flattening unmatched subcell CL_gf180mcu_fd_sc_mcu7t5v0__mux4_1 in circuit trng_top (0)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkinv_1 in circuit trng_top (1)(27 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor2_1 in circuit trng_top (1)(15 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand2_1 in circuit trng_top (1)(27 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai22_1 in circuit trng_top (1)(4 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor4_1 in circuit trng_top (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand3_1 in circuit trng_top (1)(9 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__xnor2_1 in circuit trng_top (1)(7 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai21_1 in circuit trng_top (1)(12 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and4_1 in circuit trng_top (1)(9 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi21_1 in circuit trng_top (1)(16 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai32_1 in circuit trng_top (1)(5 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai221_1 in circuit trng_top (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nor3_1 in circuit trng_top (1)(4 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or3_1 in circuit trng_top (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__and3_1 in circuit trng_top (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__or4_1 in circuit trng_top (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai31_1 in circuit trng_top (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi22_1 in circuit trng_top (1)(4 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__oai211_1 in circuit trng_top (1)(3 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__mux4_1 in circuit trng_top (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__aoi211_1 in circuit trng_top (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__nand4_1 in circuit trng_top (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 in circuit trng_top (1)(4 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 in circuit trng_top (1)(64 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkbuf_16 in circuit trng_top (1)(9 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 in circuit trng_top (1)(7 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__dlyc_1 in circuit trng_top (1)(1 instance)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__buf_2 in circuit trng_top (1)(2 instances)
+Flattening unmatched subcell gf180mcu_fd_sc_mcu7t5v0__buf_4 in circuit trng_top (1)(1 instance)
+
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__fillcap_64 in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__and2_1 in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__dlyb_1 in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__mux2_2 in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__fillcap_4 in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__xor2_1 in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__antenna in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__fillcap_8 in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__fillcap_16 in cell trng_top (1) makes a better match
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__fillcap_32 in cell trng_top (1) makes a better match
+Making another compare attempt.
+
+Class trng_top (0):  Merged 464 parallel devices.
+Class trng_top (1):  Merged 428 parallel devices.
+Subcircuit summary:
+Circuit 1: trng_top                        |Circuit 2: trng_top                        
+-------------------------------------------|-------------------------------------------
+nfet_05v0 (2512->2301)                     |nfet_05v0 (2512->2301)                     
+pfet_05v0 (2530->2301)                     |pfet_05v0 (2530->2301)                     
+diode_nd2ps_06v0 (18->6)                   |diode_nd2ps_06v0 (18->6)                   
+diode_pd2nw_06v0 (18->6)                   |diode_pd2nw_06v0 (18->6)                   
+Number of devices: 4614                    |Number of devices: 4614                    
+Number of nets: 2829                       |Number of nets: 2829                       
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 4 symmetries.
+
+Subcircuit pins:
+Circuit 1: trng_top                        |Circuit 2: trng_top                        
+-------------------------------------------|-------------------------------------------
+uart_busy                                  |uart_busy                                  
+apt_pass                                   |apt_pass                                   
+rct_pass                                   |rct_pass                                   
+uart_tx                                    |uart_tx                                    
+clk                                        |clk                                        
+enable                                     |enable                                     
+rst_n                                      |rst_n                                      
+trng_async                                 |trng_async                                 
+vssd1                                      |vssd1                                      
+vccd1                                      |vccd1                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes trng_top and trng_top are equivalent.
+Flattening unmatched subcell biasing in circuit ring_oscillator_final (1)(4 instances)
+Flattening unmatched subcell inv_starved in circuit ring_oscillator_final (1)(24 instances)
+
+Flattening instances of gf180mcu_fd_sc_mcu7t5v0__xor2_1 in cell ring_oscillator_final (1) makes a better match
+Making another compare attempt.
+
+Subcircuit summary:
+Circuit 1: ring_oscillator_final           |Circuit 2: ring_oscillator_final           
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (56)                             |nfet_03v3 (56)                             
+pfet_03v3 (56)                             |pfet_03v3 (56)                             
+nfet_05v0 (15)                             |nfet_05v0 (15)                             
+pfet_05v0 (15)                             |pfet_05v0 (15)                             
+Number of devices: 142                     |Number of devices: 142                     
+Number of nets: 98                         |Number of nets: 98                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: ring_oscillator_final           |Circuit 2: ring_oscillator_final           
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+VinVCO                                     |VinVCO                                     
+VO                                         |VO                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ring_oscillator_final and ring_oscillator_final are equivalent.
+
+Class A53_chip_top (0):  Merged 3984 parallel devices.
+Class A53_chip_top (1):  Merged 3984 parallel devices.
+Subcircuit summary:
+Circuit 1: A53_chip_top                    |Circuit 2: A53_chip_top                    
+-------------------------------------------|-------------------------------------------
+gf180mcu_fd_sc_mcu7t5v0__fillcap_64 (1654- |gf180mcu_fd_sc_mcu7t5v0__fillcap_64 (1654- 
+gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (141->1 |gf180mcu_fd_sc_mcu7t5v0__fillcap_8 (141->1 
+gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (1808-> |gf180mcu_fd_sc_mcu7t5v0__fillcap_4 (1808-> 
+gf180mcu_fd_sc_mcu7t5v0__tiel (18)         |gf180mcu_fd_sc_mcu7t5v0__tiel (18)         
+gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (261-> |gf180mcu_fd_sc_mcu7t5v0__fillcap_32 (261-> 
+gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (118-> |gf180mcu_fd_sc_mcu7t5v0__fillcap_16 (118-> 
+gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (7)        |gf180mcu_fd_sc_mcu7t5v0__dlyb_1 (7)        
+gf180mcu_fd_sc_mcu7t5v0__antenna (20->13)  |gf180mcu_fd_sc_mcu7t5v0__antenna (20->13)  
+gf180mcu_fd_sc_mcu7t5v0__tieh (6)          |gf180mcu_fd_sc_mcu7t5v0__tieh (6)          
+gf180mcu_fd_sc_mcu7t5v0__xor2_1 (1)        |gf180mcu_fd_sc_mcu7t5v0__xor2_1 (1)        
+gf180mcu_fd_sc_mcu7t5v0__mux2_2 (1)        |gf180mcu_fd_sc_mcu7t5v0__mux2_2 (1)        
+trng_top (1)                               |trng_top (1)                               
+gf180mcu_fd_sc_mcu7t5v0__and2_1 (1)        |gf180mcu_fd_sc_mcu7t5v0__and2_1 (1)        
+ring_oscillator_final (1)                  |ring_oscillator_final (1)                  
+Number of devices: 54                      |Number of devices: 54                      
+Number of nets: 48                         |Number of nets: 48                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: A53_chip_top                    |Circuit 2: A53_chip_top                    
+-------------------------------------------|-------------------------------------------
+rst_n                                      |rst_n                                      
+test_data_in                               |test_data_in                               
+data_serial_out_IN                         |data_serial_out_IN                         
+bist_flag_out_IN                           |bist_flag_out_IN                           
+test_mode_en                               |test_mode_en                               
+vin_vco                                    |vin_vco                                    
+clk                                        |clk                                        
+analog_raw_out                             |analog_raw_out                             
+bist_flag_out_OE                           |bist_flag_out_OE                           
+bist_flag_out_PDRV0                        |bist_flag_out_PDRV0                        
+test_mode_en_PD                            |test_mode_en_PD                            
+rst_n_PU                                   |rst_n_PU                                   
+data_serial_out_PDRV0                      |data_serial_out_PDRV0                      
+data_serial_out_OE                         |data_serial_out_OE                         
+bist_flag_out_PDRV1                        |bist_flag_out_PDRV1                        
+data_serial_out_PD                         |data_serial_out_PD                         
+bist_flag_out_CS                           |bist_flag_out_CS                           
+data_serial_out_IE                         |data_serial_out_IE                         
+data_serial_out_CS                         |data_serial_out_CS                         
+bist_flag_out_IE                           |bist_flag_out_IE                           
+bist_flag_out_PD                           |bist_flag_out_PD                           
+test_mode_en_PU                            |test_mode_en_PU                            
+test_data_in_PU                            |test_data_in_PU                            
+test_data_in_PD                            |test_data_in_PD                            
+rst_n_PD                                   |rst_n_PD                                   
+data_serial_out_SL                         |data_serial_out_SL                         
+clk_PD                                     |clk_PD                                     
+bist_flag_out_SL                           |bist_flag_out_SL                           
+data_serial_out_PU                         |data_serial_out_PU                         
+bist_flag_out_PU                           |bist_flag_out_PU                           
+data_serial_out_PDRV1                      |data_serial_out_PDRV1                      
+clk_PU                                     |clk_PU                                     
+bist_flag_out_OUT                          |bist_flag_out_OUT                          
+data_serial_out_OUT                        |data_serial_out_OUT                        
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes A53_chip_top and A53_chip_top are equivalent.
+
+Final result: Circuits match uniquely.
+.

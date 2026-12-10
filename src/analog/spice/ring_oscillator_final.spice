@@ -1,5 +1,5 @@
 * Clean LVS schematic netlist for ring_oscillator_final
-.subckt ring_oscillator_final VDD GND VinVCO vo
+.subckt ring_oscillator_final VDD GND VinVCO VO
 
 * --- 3-stage Ring Oscillator (osc3) + Biasing ---
 x_bias3 VDD vbp3 vbn3 VinVCO GND biasing
@@ -40,13 +40,13 @@ x26 VDD vbp9 osc9 net18 vbn9 GND inv_starved
 * --- XOR Tree ---
 x7 osc5 osc3 vx1 VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__xor2_1
 x15 osc9 osc7 vx2 VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__xor2_1
-x27 vx2 vx1 vo VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__xor2_1
+x27 vx2 vx1 VO VDD VDD GND GND gf180mcu_fd_sc_mcu7t5v0__xor2_1
 
 .ends
 
-.subckt inv_starved vdd vbp vi vo vbn vss
-XM1 vo vi net2 vss nfet_03v3 L=0.84u W=3u nf=1
-XM2 vo vi net1 vdd pfet_03v3 L=0.84u W=6u nf=1
+.subckt inv_starved vdd vbp vi VO vbn vss
+XM1 VO vi net2 vss nfet_03v3 L=0.84u W=3u nf=1
+XM2 VO vi net1 vdd pfet_03v3 L=0.84u W=6u nf=1
 XM3 net1 vbp vdd vdd pfet_03v3 L=1u W=4u nf=1
 XM4 net2 vbn vss vss nfet_03v3 L=1u W=2u nf=1
 .ends
