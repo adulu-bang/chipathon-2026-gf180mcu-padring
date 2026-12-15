@@ -69,14 +69,14 @@ Simulated over a 100 us transient run (TT, 3.3 V, 27 °C) sampled at 10 MHz (1,0
 
 | Parameter | Measurement |
 | :--- | :--- |
-| **Osc3 Frequency** | `212.91 MHz` |
-| **Osc5 Frequency** | `124.27 MHz` |
-| **Osc7 Frequency** | `91.25 MHz` |
-| **Osc9 Frequency** | `71.78 MHz` |
-| **Osc3 Random Jitter (RJ)** | `71.65 ps` |
-| **Osc5 Random Jitter (RJ)** | `86.52 ps` |
-| **Osc7 Random Jitter (RJ)** | `69.17 ps` |
-| **Osc9 Random Jitter (RJ)** | `89.01 ps` |
+| **Osc3 Frequency** | 212.91 MHz |
+| **Osc5 Frequency** | 124.27 MHz |
+| **Osc7 Frequency** | 91.25 MHz |
+| **Osc9 Frequency** | 71.78 MHz|
+| **Osc3 Random Jitter (RJ)** | 71.65 ps |
+| **Osc5 Random Jitter (RJ)** | 86.52 ps |
+| **Osc7 Random Jitter (RJ)** | 69.17 ps|
+| **Osc9 Random Jitter (RJ)** | 89.01 ps |
 | **Proportion of 1s** | 48.50% (Ideal 50%)|
 | **Shannon Entropy** | 0.9994 bits/bit (Ideal 1.0000)|
 
@@ -85,20 +85,20 @@ Simulated over a 1 us transient run (TT, 3.3 V, 27 °C, `VinVCO` = 1.65 V) on th
 
 | Parameter | Measurement |
 | :--- | :--- |
-| **Osc3 Frequency** | `172.58 MHz` |
-| **Osc5 Frequency** | `95.41 MHz` |
-| **Osc7 Frequency** | `68.33 MHz` |
-| **Osc9 Frequency** | `53.96 MHz` |
-| **XOR Output (`VO`) Frequency** | `125.90 MHz` |
-| **Osc3 Period Jitter (RMS)** | `17.59 ps` |
-| **Osc5 Period Jitter (RMS)** | `34.63 ps` |
-| **Osc7 Period Jitter (RMS)** | `66.89 ps` |
-| **Osc9 Period Jitter (RMS)** | `77.76 ps` |
+| **Osc3 Frequency** | 172.58 MHz|
+| **Osc5 Frequency** | 95.41 MHz|
+| **Osc7 Frequency** | 68.33 MHz |
+| **Osc9 Frequency** | 53.96 MHz |
+| **XOR Output (`VO`) Frequency** | 125.90 MHz |
+| **Osc3 Period Jitter (RMS)** | 17.59 ps |
+| **Osc5 Period Jitter (RMS)** | 34.63 ps |
+| **Osc7 Period Jitter (RMS)** | 66.89 ps |
+| **Osc9 Period Jitter (RMS)** | 77.76 ps |
 | **`VO` Raw Duty Cycle** | 40.10% |
 | **Nominal Supply Current** | 1.205 mA (3.98 mW) |
-| **Worst-Case Slow `VO` (SS, 3.0 V, 125 °C)** | `78.01 MHz` (-0.03 to 3.02 V) |
-| **Worst-Case Fast `VO` (FF, 3.6 V, -40 °C)** | `200.91 MHz` (1.92 mA avg) |
-| **`VinVCO` Tuning Range (1.20 V to 2.10 V)** | `88.26 MHz` to `136.75 MHz` (`VO`) |
+| **Worst-Case Slow `VO` (SS, 3.0 V, 125 °C)** | 78.01 MHz (-0.03 to 3.02 V) |
+| **Worst-Case Fast `VO` (FF, 3.6 V, -40 °C)** | 200.91 MHz (1.92 mA avg) |
+| **`VinVCO` Tuning Range (1.20 V to 2.10 V)** | 88.26 MHz to 136.75 MHz (`VO`) |
 
 
 ## 6. Simulation Waveforms
