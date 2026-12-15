@@ -9,19 +9,23 @@
 * **Project Tracker:** [Tracker Sheet](https://docs.google.com/spreadsheets/d/1-ozuuI4A2vr-vA2QuO2DlhXjDHzm8IHm-ncEqCDuqfo/edit?gid=0#gid=0)
 
 ---
+
 ## 2. Signoff Status
 
-| Verification Stage | Scope | Tool / Flow | Status | Log |
+Verification methodology, Pre-PEX, Post-PEX tables, PVT/bias sweeps, and waveforms are documented in [**`signoff_reports/README.md`**](signoff_reports/README.md).
+
+| Verification Stage | Scope | Tool/Flow | Status | Log |
 | :--- | :--- | :--- | :--- | :--- |
 | **Standalone Macro DRC** | `ring_oscillator_final.gds` | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed** | [`signoff_reports/ro_drc_full.lyrdb`](signoff_reports/ro_drc_full.lyrdb) |
 | **Top-Level Full DRC** | `A53_chip_top.gds` | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed** | [`signoff_reports/a53_drc_full.lyrdb`](signoff_reports/a53_drc_full.lyrdb) |
 | **Slot Connectivity DRC** | `A53_chip_top.gds` | KLayout (`conn_drc=true`) | **Passed** | [`signoff_reports/a53_drc_conn.lyrdb`](signoff_reports/a53_drc_conn.lyrdb) |
 | **Antenna DRC** | `A53_chip_top.gds` | KLayout (`antenna.drc`) | **Passed** | [`signoff_reports/a53_antenna.lyrdb`](signoff_reports/a53_antenna.lyrdb) |
 | **Analog Macro LVS** | `ring_oscillator_final` | Magic + Netgen (`142/142` devs, `98/98` nets) | **Passed** | [`signoff_reports/ro_lvs_final.log`](signoff_reports/ro_lvs_final.log) |
-| **Top-Level Integration LVS** | `A53_chip_top` | Magic + Netgen (`54/54` insts, `48/48` nets) | **Passed** | [`signoff_reports/a53_top_lvs.log`](signoff_reports/a53_top_lvs.log)|
-| **Analog PEX / PVT / MC** | `ring_oscillator_final` | Magic PEX + NGSpice | **Next** | Post-layout nominal, corner & mismatch sweep |
-| **Mixed-Signal Co-Sim** | PEX Analog + Digital RTL | NGSpice `vlnggen` + Verilator | **Planned** | End-to-end bitstream-to-UART chain |
+| **Top-Level Integration LVS** | `A53_chip_top` | Magic + Netgen (`54/54` insts, `48/48` nets) | **Passed** | [`signoff_reports/a53_top_lvs.log`](signoff_reports/a53_top_lvs.log) |
+| **Analog PEX & PVT Corners** | `ring_oscillator_final` | Magic R+C PEX + NGSpice (`1 us` nom, `500 ns` PVT/Bias) | **Passed (`VO`: `125.90 MHz` TT, `78.01 MHz` SS, `200.91 MHz` FF; max `I_VDD` `1.92 mA`)** | [`signoff_reports/README.md`](signoff_reports/README.md) |
+| **Mixed-Signal Co-Sim** | PEX Analog + Digital RTL | NGSpice `vlnggen` + Verilator | **Planned** |  |
 
+---
 
 ## 3. Design Objectives & System Overview
 Implement a secure mixed-signal True Random Number Generator (TRNG) on GF180MCU using thermal noise-induced phase jitter, coupled with real-time NIST-compliant health monitoring and a self-timed UART readout.
@@ -35,11 +39,13 @@ Implement a secure mixed-signal True Random Number Generator (TRNG) on GF180MCU 
 ---
 
 ## 4. Architecture & Approach
-The entropy core drives four parallel current-starved ring oscillators (3, 5, 7, and 9 stages) controlled by a single external master bias pin (`VinVCO`). External biasing provides post-silicon tunability across PVT corners.
+The entropy core drives four parallel current-starved ring oscillators (3, 5, 7, and 9 stages) controlled by a single external bias input,  `VinVCO`. External biasing provides post-silicon tunability across PVT corners.
 
-Through transient sweeps, nominal `VinVCO` was set to **1.05 V**, operating the oscillators between **71 MHz and 212 MHz** to maximize thermal-noise phase jitter accumulation while preserving clean slew rates into the XOR combination stage.
 
-On the digital backend, a **2-flip-flop synchronizer** aligns the asynchronous XOR output to the system clock domain. A **Von Neumann extractor** decimates bit pairs to remove bias, forwarding valid bits to the **BIST engine**. If either RCT or APT detects statistical degradation, `valid_out` deasserts to block compromised bits until entropy recovers. A buffering **UART TX** state machine packs validated bits into 8-bit serial frames for external capture.
+In pre-layout schematic sweeps, `VinVCO` was initially targeted around **1.05 V**. After full R+C parasitic extraction (`TT`, `3.3 V`, `27 °C`), post-layout characterization was verified at **`VinVCO = 1.65 V`** nominal, where the combined XOR output (`VO`) runs at **`125.90 MHz`** (down from **`159.92 MHz`** pre-layout). Sweeping `VinVCO` from 1.20 V to 2.10 V varies `VO` from `88.26 MHz` up to `136.75 MHz`, with 1.20 V to 1.50 V serving as the best low-power bring-up range so the XOR tree outputs full-swings.
+
+
+Crossing to the digital domain, a **2-flip-flop synchronizer** aligns the asynchronous XOR output to the system clock domain. A **Von Neumann extractor** decimates bit pairs to remove bias, forwarding valid bits to the **BIST engine**. If either RCT or APT detects statistical degradation, `valid_out` deasserts to block compromised bits until entropy recovers. A buffering **UART TX** state machine packs validated bits into 8-bit serial frames for external capture.
 
 ---
 
@@ -57,32 +63,57 @@ On the digital backend, a **2-flip-flop synchronizer** aligns the asynchronous X
 | **Total Design** | **Sequential (DFFs)** | **68** |
 | **Total Design** | **Overall Footprint** | **236** |
 
-### Analog Characterization & Statistical Verification (Nominal Pre-Layout)
-Simulated over a 100 µs transient run (`TT`, `3.3 V`, `27 °C`) sampled at 10 MHz (1,000 contiguous bits).
 
-| Parameter | Measurement | Target / Ideal |
-| :--- | :--- | :--- |
-| **Osc3 Frequency** | 212.91 MHz | ~200 MHz |
-| **Osc5 Frequency** | 124.27 MHz | < 150 MHz |
-| **Osc7 Frequency** | 91.25 MHz | < 100 MHz |
-| **Osc9 Frequency** | 71.78 MHz | < 80 MHz |
-| **Osc3 Random Jitter (RJ)** | 71.65 ps | Maximize |
-| **Osc5 Random Jitter (RJ)** | 86.52 ps | Maximize |
-| **Osc7 Random Jitter (RJ)** | 69.17 ps | Maximize |
-| **Osc9 Random Jitter (RJ)** | 89.01 ps | Maximize |
-| **Proportion of 1s** | 48.50% | 50.00% |
-| **Shannon Entropy** | 0.9994 bits/bit | 1.0000 bits/bit |
+### Pre-Layout Nominal Analog Characterization & Statistical Verification
+Simulated over a 100 us transient run (TT, 3.3 V, 27 °C) sampled at 10 MHz (1,000 contiguous bits).
 
----
+| Parameter | Measurement |
+| :--- | :--- |
+| **Osc3 Frequency** | `212.91 MHz` |
+| **Osc5 Frequency** | `124.27 MHz` |
+| **Osc7 Frequency** | `91.25 MHz` |
+| **Osc9 Frequency** | `71.78 MHz` |
+| **Osc3 Random Jitter (RJ)** | `71.65 ps` |
+| **Osc5 Random Jitter (RJ)** | `86.52 ps` |
+| **Osc7 Random Jitter (RJ)** | `69.17 ps` |
+| **Osc9 Random Jitter (RJ)** | `89.01 ps` |
+| **Proportion of 1s** | 48.50% (Ideal 50%)|
+| **Shannon Entropy** | 0.9994 bits/bit (Ideal 1.0000)|
+
+### Post-Layout Analog Verification Summary
+Simulated over a 1 us transient run (TT, 3.3 V, 27 °C, `VinVCO` = 1.65 V) on the R+C extracted netlist, alongside 500 ns PVT and bias sweeps. Full tables and plots are available in [**`signoff_reports/README.md`**](signoff_reports/README.md) ([nominal CSV](signoff_reports/pex_pre_vs_post_comparison.csv), [PVT/bias CSV](signoff_reports/pex_pvt_bias_summary.csv)).
+
+| Parameter | Measurement |
+| :--- | :--- |
+| **Osc3 Frequency** | `172.58 MHz` |
+| **Osc5 Frequency** | `95.41 MHz` |
+| **Osc7 Frequency** | `68.33 MHz` |
+| **Osc9 Frequency** | `53.96 MHz` |
+| **XOR Output (`VO`) Frequency** | `125.90 MHz` |
+| **Osc3 Period Jitter (RMS)** | `17.59 ps` |
+| **Osc5 Period Jitter (RMS)** | `34.63 ps` |
+| **Osc7 Period Jitter (RMS)** | `66.89 ps` |
+| **Osc9 Period Jitter (RMS)** | `77.76 ps` |
+| **`VO` Raw Duty Cycle** | 40.10% |
+| **Nominal Supply Current** | 1.205 mA (3.98 mW) |
+| **Worst-Case Slow `VO` (SS, 3.0 V, 125 °C)** | `78.01 MHz` (-0.03 to 3.02 V) |
+| **Worst-Case Fast `VO` (FF, 3.6 V, -40 °C)** | `200.91 MHz` (1.92 mA avg) |
+| **`VinVCO` Tuning Range (1.20 V to 2.10 V)** | `88.26 MHz` to `136.75 MHz` (`VO`) |
 
 
 ## 6. Simulation Waveforms
 
-* **Analog Transient (`RO_out.jpeg`):** Four current-starved ring oscillators (bottom) and rail-to-rail `0 V–3.3 V` XOR-combined output (top).
+* **Post-Layout PEX Transient & PVT Summary:**
+
+  ![Post-PEX Transient Waveforms](signoff_reports/plots/pex_all_oscillators_waveforms.png)
+
+  ![PVT and Bias Summary](signoff_reports/plots/pex_pvt_bias_summary.png)
+
+* **Pre-Layout Analog Transient:** Four current-starved ring oscillators (bottom) and rail-to-rail `0 V to 3.3 V` XOR-combined output (top).
 
   ![Analog Transient Simulation](docs/sim_results/RO_out.jpeg)
 
-* **Digital Pipeline (`s1` → `s5`):**
+* **Digital Pipeline (`s1` to `s5`):**
   * Raw asynchronous input at macro boundary:
 
     ![Raw Bitstream Input](docs/sim_results/s1_input_to_dig_bbox.png)
@@ -121,13 +152,15 @@ Simulated over a 100 µs transient run (`TT`, `3.3 V`, `27 °C`) sampled at 10 M
 
 ## 8. Operating Assumptions & Test Plan
 * **Process:** GF180MCU D (5LM)
-* **Nominal Operating Point:** `VDD = 3.3 V`, `VinVCO = 1.05 V`, `27 °C`, `TT`
-* **Planned Post-Layout Signoff Corners:** `TT / FF / SS / FS / SF`, `VDD = 3.0 V–3.6 V`, `-40 °C to 125 °C`, plus Monte Carlo mismatch
+* **Supply & Bias:** VDD = 3.3 V nominal; `VinVCO` externally tunable (1.20 V to 1.50 V recommended, 1.65 V nominal PEX signoff bias)
+* **Completed Post-Layout Corners:** TT / FF / SS / FS / SF, VDD = 3.0 V to 3.6 V, -40 °C to 125 °C
+
 * **Silicon Bring-Up & Test Plan:** See [`docs/Test_plan.md`](docs/Test_plan.md)
 
 ---
 
 ## 9. Appendix & Acknowledgments
+* **Signoff Report:** [`signoff_reports/README.md`](signoff_reports/README.md)
 * **GitHub Repository:** [adulu-bang/chipathon-2026-gf180mcu-padring](https://github.com/adulu-bang/chipathon-2026-gf180mcu-padring)
 * **Proposal Slides:** [Slide Deck](https://docs.google.com/presentation/d/1zyiSy5pXFW7qDK3PnsmIJJ3JKncjwmS0C97lQ60cgV0/edit?usp=sharing)
 * **Pin Requirements:** [Pinout Sheet](https://docs.google.com/spreadsheets/d/1vlf4bobqyBpes0OXRo3WkeBfvZ0Q98wy23-1s9zWPs0/edit?usp=sharing)

@@ -7,3 +7,9 @@ final/
 img/
 .ipynb_checkpoints/
 backups/
+pex/*.dat
+pex/tb_*.spice
+pex/pvt_runs/
+pex/mc_runs/
+scripts/generate_signoff_docs.py
+scripts/analyze_and_plot_pex.py
