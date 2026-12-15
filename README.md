@@ -14,16 +14,17 @@
 
 Verification methodology, Pre-PEX, Post-PEX tables, PVT/bias sweeps, and waveforms are documented in [**`signoff_reports/README.md`**](signoff_reports/README.md).
 
-| Verification Stage | Scope | Tool/Flow | Status | Log |
-| :--- | :--- | :--- | :--- | :--- |
-| **Standalone Macro DRC** | `ring_oscillator_final.gds` | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed** | [`signoff_reports/ro_drc_full.lyrdb`](signoff_reports/ro_drc_full.lyrdb) |
-| **Top-Level Full DRC** | `A53_chip_top.gds` | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed** | [`signoff_reports/a53_drc_full.lyrdb`](signoff_reports/a53_drc_full.lyrdb) |
-| **Slot Connectivity DRC** | `A53_chip_top.gds` | KLayout (`conn_drc=true`) | **Passed** | [`signoff_reports/a53_drc_conn.lyrdb`](signoff_reports/a53_drc_conn.lyrdb) |
-| **Antenna DRC** | `A53_chip_top.gds` | KLayout (`antenna.drc`) | **Passed** | [`signoff_reports/a53_antenna.lyrdb`](signoff_reports/a53_antenna.lyrdb) |
-| **Analog Macro LVS** | `ring_oscillator_final` | Magic + Netgen (`142/142` devs, `98/98` nets) | **Passed** | [`signoff_reports/ro_lvs_final.log`](signoff_reports/ro_lvs_final.log) |
-| **Top-Level Integration LVS** | `A53_chip_top` | Magic + Netgen (`54/54` insts, `48/48` nets) | **Passed** | [`signoff_reports/a53_top_lvs.log`](signoff_reports/a53_top_lvs.log) |
-| **Analog PEX & PVT Corners** | `ring_oscillator_final` | Magic R+C PEX + NGSpice (`1 us` nom, `500 ns` PVT/Bias) | **Passed (`VO`: `125.90 MHz` TT, `78.01 MHz` SS, `200.91 MHz` FF; max `I_VDD` `1.92 mA`)** | [`signoff_reports/README.md`](signoff_reports/README.md) |
-| **Mixed-Signal Co-Sim** | PEX Analog + Digital RTL | NGSpice `vlnggen` + Verilator | **Planned** |  |
+| Verification Stage | Tool/Flow | Status | Log |
+| :--- | :--- | :--- | :--- |
+| **Standalone Macro DRC** | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed** | [`signoff_reports/ro_drc_full.lyrdb`](signoff_reports/ro_drc_full.lyrdb) |
+| **Top-Level Full DRC** | KLayout (FEOL+BEOL+Offgrid+Conn) | **Passed** | [`signoff_reports/a53_drc_full.lyrdb`](signoff_reports/a53_drc_full.lyrdb) |
+| **Slot Connectivity DRC** | KLayout (`conn_drc=true`) | **Passed** | [`signoff_reports/a53_drc_conn.lyrdb`](signoff_reports/a53_drc_conn.lyrdb) |
+| **Antenna DRC** | KLayout (`antenna.drc`) | **Passed** | [`signoff_reports/a53_antenna.lyrdb`](signoff_reports/a53_antenna.lyrdb) |
+| **Analog Macro LVS** | Magic + Netgen (142/142 devs, 98/98 nets) | **Passed** | [`signoff_reports/ro_lvs_final.log`](signoff_reports/ro_lvs_final.log) |
+| **Top-Level Integration LVS** | Magic + Netgen (54/54 insts, 48/48 nets) | **Passed** | [`signoff_reports/a53_top_lvs.log`](signoff_reports/a53_top_lvs.log) |
+| **Analog PEX & PVT Corners** | Magic R+C PEX + NGSpice (1 us nom, 500 ns PVT/Bias) | **Passed** (`VO`: 125.90 MHz `TT`, 78.01 MHz `SS`, 200.91 MHz `FF`) | [`signoff_reports/README.md`](signoff_reports/README.md) |
+| **Mixed-Signal Co-Sim** | NGSpice `vlnggen` + Verilator | **Planned** |  |
+
 
 ---
 
