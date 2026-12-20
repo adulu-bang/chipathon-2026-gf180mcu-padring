@@ -13,4 +13,5 @@ pex/pvt_runs/
 pex/mc_runs/
 scripts/generate_signoff_docs.py
 scripts/analyze_and_plot_pex.py
-signoff_reports/issues/SSCS_2026_08.gf.lyrdb
+signoff_reports/issues/
+signoff_reports/ESD_FIX_CHANGELOG.md

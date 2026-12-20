@@ -33,6 +33,12 @@
 
 source $::env(SCRIPTS_DIR)/openroad/common/pdn_cfg.tcl
 
+# Connect Metal2 (io_secondary_5p0) and Metal1 (ring_oscillator_final) macro PG pins to PDN stripes
+add_pdn_connect -grid macro -layers "Metal2 Metal5"
+add_pdn_connect -grid macro -layers "Metal2 Metal4"
+add_pdn_connect -grid macro -layers "Metal1 Metal5"
+add_pdn_connect -grid macro -layers "Metal1 Metal4"
+
 namespace eval bridge {
     # Cut spacing used inside via arrays. 0.36um satisfies gf180mcu V2.2b /
     # V3.2b / V4.2b (spacing in 4x4-or-larger arrays) regardless of array size.
@@ -242,10 +248,10 @@ proc bridge::run {} {
                 set rh [expr {[$r yMax] - [$r yMin]}]
                 if {$edge in {W E}} {
                     if {$rl ne $vlayer || $rh <= $rw} continue
-                    if {[$r yMin] > $y0 || [$r yMax] < $y1} continue
+                    if {[$r yMax] <= $y0 || [$r yMin] >= $y1} continue
                 } else {
                     if {$rl ne $hlayer || $rw <= $rh} continue
-                    if {[$r xMin] > $x0 || [$r xMax] < $x1} continue
+                    if {[$r xMax] <= $x0 || [$r xMin] >= $x1} continue
                 }
                 if {$ring eq ""} { set ring $r; continue }
                 switch $edge {
@@ -265,11 +271,15 @@ proc bridge::run {} {
             # Strip on the pin layer, die edge -> far side of the ring, and the
             # overlap region R where the via stack goes. `axis` is the axis
             # along the pin's width (where foreign stripes get cut out).
+            set oy0 [expr {max($y0, $ry0)}]
+            set oy1 [expr {min($y1, $ry1)}]
+            set ox0 [expr {max($x0, $rx0)}]
+            set ox1 [expr {min($x1, $rx1)}]
             switch $edge {
-                W { set s [list $dx0 $y0 $rx1 $y1]; set R [list $rx0 $y0 $rx1 $y1]; set axis y }
-                E { set s [list $rx0 $y0 $dx1 $y1]; set R [list $rx0 $y0 $rx1 $y1]; set axis y }
-                N { set s [list $x0 $ry0 $x1 $dy1]; set R [list $x0 $ry0 $x1 $ry1]; set axis x }
-                S { set s [list $x0 $dy0 $x1 $ry1]; set R [list $x0 $ry0 $x1 $ry1]; set axis x }
+                W { set s [list $dx0 $y0 $rx1 $y1]; set R [list $rx0 $oy0 $rx1 $oy1]; set axis y }
+                E { set s [list $rx0 $y0 $dx1 $y1]; set R [list $rx0 $oy0 $rx1 $oy1]; set axis y }
+                N { set s [list $x0 $ry0 $x1 $dy1]; set R [list $ox0 $ry0 $ox1 $ry1]; set axis x }
+                S { set s [list $x0 $dy0 $x1 $ry1]; set R [list $ox0 $ry0 $ox1 $ry1]; set axis x }
             }
             lassign $s sx0 sy0 sx1 sy1
             lassign $R Rx0 Ry0 Rx1 Ry1

@@ -21,7 +21,8 @@
 		""
 	],
 	"LVS_SPICE_FILES": [
-		"$UPRJ_ROOT/src/analog/spice/ring_oscillator_final.spice"
+		"$UPRJ_ROOT/src/analog/spice/ring_oscillator_final.spice",
+		"$UPRJ_ROOT/src/analog/spice/io_secondary_5p0.spice"
 	],
 	"LVS_VERILOG_FILES": [
 		"$UPRJ_ROOT/src/top_level_netlist/A53_chip_top.pnl.v",
