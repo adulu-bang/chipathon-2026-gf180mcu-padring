@@ -71,36 +71,37 @@ module A53_chip_top (analog_raw_out,
  inout GND;
  inout VDD;
 
+ wire _00_;
  wire _unused_inputs;
- wire net21;
- wire net20;
+ wire net23;
+ wire net22;
  wire net1;
  wire net29;
  wire net5;
- wire net19;
- wire net22;
- wire net23;
  wire net24;
  wire net7;
  wire net8;
  wire net9;
  wire net10;
+ wire net11;
+ wire net12;
+ wire net13;
  wire net2;
  wire net25;
  wire net6;
- wire net11;
- wire net26;
- wire net12;
- wire net13;
  wire net14;
+ wire net26;
  wire net15;
- wire net27;
- wire net3;
  wire net16;
  wire net17;
+ wire net18;
+ wire net27;
+ wire net3;
+ wire net19;
+ wire net20;
  wire net4;
  wire net28;
- wire net18;
+ wire net21;
  wire \u_trng_core.apt_pass_w ;
  wire \u_trng_core.raw_trng_sig ;
  wire \u_trng_core.rct_pass_w ;
@@ -234,22 +235,32 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__00__Z (.I(net5),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__01__I (.I(net4),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__01__I0 (.I(\u_trng_core.trng_out ),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__01__ZN (.I(_00_),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__01__S (.I(net4),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__02__Z (.I(net5),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__01__Z (.I(net6),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__03__I0 (.I(\u_trng_core.trng_out ),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__03__S (.I(net4),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA__03__Z (.I(net6),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
@@ -304,7 +315,7 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__antenna \ANTENNA_u_trng_core.u_digital_enable  (.I(net4),
+ gf180mcu_fd_sc_mcu7t5v0__antenna \ANTENNA_u_trng_core.u_digital_enable  (.I(_00_),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
@@ -4686,15 +4697,23 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_135_16 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
  gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_135_174 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_135_2 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_135_2 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_135_359 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_135_48 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -4710,7 +4729,11 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_135_66 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_135_64 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_135_68 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -4786,10 +4809,6 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_136_16 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
  gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_136_171 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
@@ -4798,11 +4817,7 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_136_2 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_136_32 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_136_2 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -9146,11 +9161,7 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_42_307 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_42_309 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_42_307 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -9258,11 +9269,7 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_43_298 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_43_306 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_43_298 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -9694,31 +9701,7 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_47_308 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_47_316 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_47_320 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_47_322 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_47_331 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_47_337 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_47_339 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_47_308 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -12686,11 +12669,39 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_69_282 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_69_282 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_69_346 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_69_298 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_69_306 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_69_310 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_69_314 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_69_322 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_69_328 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_69_344 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_69_348 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -13134,35 +13145,11 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_72_107 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_72_107 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_72_139 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_72_149 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_72_157 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_72_161 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_72_163 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_72_166 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_72_174 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_72_171 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -13282,27 +13269,11 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_73_142 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_73_142 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_73_146 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_73_148 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_73_164 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_73_170 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(GND),
-    .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_73_202 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_73_206 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -13438,7 +13409,7 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_74_177 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_74_177 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -13446,7 +13417,23 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_74_241 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_74_209 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_74_225 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_74_231 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_74_239 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_74_243 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -13562,15 +13549,31 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_75_206 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_75_208 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_75_212 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_75_212 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_75_276 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_75_229 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_75_235 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_75_267 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_75_275 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_75_279 (.VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
@@ -21458,14 +21461,20 @@ module A53_chip_top (analog_raw_out,
     .VSS(GND));
  gf180mcu_fd_sc_mcu7t5v0__filltie TAP_TAPCELL_ROW_9_3_1854 (.VDD(VDD),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__and2_1 _00_ (.A1(\u_trng_core.rct_pass_w ),
+ gf180mcu_fd_sc_mcu7t5v0__clkinv_1 _01_ (.I(net4),
+    .ZN(_00_),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(GND),
+    .VSS(GND));
+ gf180mcu_fd_sc_mcu7t5v0__and2_1 _02_ (.A1(\u_trng_core.rct_pass_w ),
     .A2(\u_trng_core.apt_pass_w ),
     .Z(net5),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__mux2_2 _01_ (.I0(\u_trng_core.trng_out ),
+ gf180mcu_fd_sc_mcu7t5v0__mux2_2 _03_ (.I0(\u_trng_core.trng_out ),
     .I1(net3),
     .S(net4),
     .Z(net6),
@@ -21473,7 +21482,7 @@ module A53_chip_top (analog_raw_out,
     .VNW(VDD),
     .VPW(GND),
     .VSS(GND));
- gf180mcu_fd_sc_mcu7t5v0__xor2_1 _02_ (.A1(net1),
+ gf180mcu_fd_sc_mcu7t5v0__xor2_1 _04_ (.A1(net1),
     .A2(net2),
     .Z(_unused_inputs),
     .VDD(VDD),
@@ -21522,7 +21531,7 @@ module A53_chip_top (analog_raw_out,
     .VO(\u_trng_core.raw_trng_sig ));
  trng_top \u_trng_core.u_digital  (.apt_pass(\u_trng_core.apt_pass_w ),
     .clk(clk),
-    .enable(net4),
+    .enable(_00_),
     .rct_pass(\u_trng_core.rct_pass_w ),
     .rst_n(rst_n),
     .trng_async(\u_trng_core.raw_trng_sig ),
@@ -21538,28 +21547,28 @@ module A53_chip_top (analog_raw_out,
     .VSS(GND),
     .ASIG5V(vin_vco),
     .to_gate(\u_trng_core.vin_vco_core ));
- assign bist_flag_out_CS = net20;
- assign bist_flag_out_IE = net19;
+ assign bist_flag_out_CS = net22;
+ assign bist_flag_out_IE = net21;
  assign bist_flag_out_OE = net28;
- assign bist_flag_out_PD = net18;
+ assign bist_flag_out_PD = net23;
  assign bist_flag_out_PDRV0 = net29;
- assign bist_flag_out_PDRV1 = net21;
- assign bist_flag_out_PU = net22;
- assign bist_flag_out_SL = net23;
- assign clk_PD = net;
- assign clk_PU = net7;
- assign data_serial_out_CS = net8;
- assign data_serial_out_IE = net9;
+ assign bist_flag_out_PDRV1 = net;
+ assign bist_flag_out_PU = net7;
+ assign bist_flag_out_SL = net8;
+ assign clk_PD = net9;
+ assign clk_PU = net10;
+ assign data_serial_out_CS = net11;
+ assign data_serial_out_IE = net12;
  assign data_serial_out_OE = net24;
- assign data_serial_out_PD = net10;
+ assign data_serial_out_PD = net13;
  assign data_serial_out_PDRV0 = net25;
- assign data_serial_out_PDRV1 = net11;
- assign data_serial_out_PU = net12;
- assign data_serial_out_SL = net13;
- assign rst_n_PD = net14;
+ assign data_serial_out_PDRV1 = net14;
+ assign data_serial_out_PU = net15;
+ assign data_serial_out_SL = net16;
+ assign rst_n_PD = net17;
  assign rst_n_PU = net26;
- assign test_data_in_PD = net15;
- assign test_data_in_PU = net16;
+ assign test_data_in_PD = net18;
+ assign test_data_in_PU = net19;
  assign test_mode_en_PD = net27;
- assign test_mode_en_PU = net17;
+ assign test_mode_en_PU = net20;
 endmodule

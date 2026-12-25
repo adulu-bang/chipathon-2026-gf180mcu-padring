@@ -62,7 +62,7 @@ module A53_trng_top (
         `endif
         .clk(clk),
         .rst_n(rst_n),
-        .enable(test_mode_en),
+        .enable(~test_mode_en),
         .trng_async(raw_trng_sig),
         .uart_tx(trng_out),
         .uart_busy(uart_busy_w),
